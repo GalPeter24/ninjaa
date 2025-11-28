@@ -1,0 +1,16 @@
+[gd_scene load_steps=4 format=3 uid="uid://bv4sr2urnwujv"]
+
+[ext_resource type="Script" uid="uid://dfc0rb0x0p56k" path="res://scenes/Key.cs" id="1_fttkb"]
+[ext_resource type="Texture2D" uid="uid://cmlm7emlpr4h5" path="res://art/GoldKey.png" id="2_5ieuq"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_pa2l1"]
+radius = 8.0
+
+[node name="key" type="Area2D"]
+script = ExtResource("1_fttkb")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("2_5ieuq")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("CircleShape2D_pa2l1")
